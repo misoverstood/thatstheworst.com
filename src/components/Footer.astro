@@ -10,7 +10,7 @@ const { noMarginTop = false, class: className, ...attrs } = Astro.props;
 // The site list, its order and format live in one place:
 //   https://github.com/misoverstood/links-ring (ring.js)
 // ring.js fills the nav below in the browser. Don't hardcode the list here.
-// It outputs <a> links (current site as a[aria-current="page"]) separated by
+// It outputs <a> links (current site as a[aria-current]: "page" on home, "true" elsewhere) separated by
 // <span class="sep">, so they're styled from the nav with child selectors.
 ---
 
